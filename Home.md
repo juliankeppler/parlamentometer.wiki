@@ -1,6 +1,6 @@
 ### Zielstellung des Projekts
 Ziel ist es, eine grafische Darstellung der zeitabhängigen Relevanz bestimmter Themen im Diskurs des deutschen Bundestags bereitzustellen.  
-(siehe Google Trends)
+(à la Google Trends)
 
 ![](https://cdn.discordapp.com/attachments/435461260004425740/861247865706643456/unknown.png)
 
