@@ -1,0 +1,1 @@
+![UML-Diagramm](https://image.prntscr.com/image/pL-5Bn0LRma-1ouwQZCCxw.png)
