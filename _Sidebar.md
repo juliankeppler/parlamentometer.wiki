@@ -1,8 +1,8 @@
 # Content
 * [Home](Home)
+* [Tutorial](Tutorial)
 * [Klassenstruktur](UML)  
   * [Aktivitätsdiagramm](Programmablauf)
-* [Tutorial](Tutorial)
 * [Documentation](Documentation)
   * [DIP.cs]()
   * [Plot.cs]()
